@@ -1,0 +1,6 @@
+{
+  "name": "MASTER_SELL.PK",
+  "description": "Buy and sell verified mobiles, cars, and property across Pakistan with 100% direct seller payout and 0.001% web tax.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
